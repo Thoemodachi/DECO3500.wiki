@@ -1,7 +1,7 @@
 **Target Audience:**
 UQ students under EAIT faculty.
 
-**Aim of the interview: **
+**Aim of the interview:**
 Where do students study
 * What subjects do they study, what content is covered in those subjects
 * How frequently do they study, what is a typical week like for them?
