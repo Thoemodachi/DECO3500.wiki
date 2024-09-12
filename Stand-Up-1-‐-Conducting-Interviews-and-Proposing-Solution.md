@@ -1,4 +1,4 @@
-**Target Audience: **
+**Target Audience:**
 UQ students under EAIT faculty.
 
 **Aim of the interview: **
