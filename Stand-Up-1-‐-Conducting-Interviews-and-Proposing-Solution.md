@@ -71,22 +71,22 @@ Thank you for taking the time to speak with me today. I'm interested in learning
 ![image](https://github.com/user-attachments/assets/12063f71-d96e-49a5-aaf8-4676b17736ea)
 
 ### Data Analysis and Discussion
-**Overall**
+* **Overall**
 The interviews provide valuable insights into the diverse study habits, challenges, and preferences of students engaged in IT and Computer Science-related fields. A recurring theme across the interviews is the significant role of mobile technology and digital tools in students' academic lives, with most participants relying on platforms like Blackboard, Google, YouTube, and Notion for research, note-taking, and project management. However, there is room for improvement in these tools, particularly in terms of mobile-friendliness, integration across platforms, and offering more interactive resources like coding challenges and real-time study assistance.
 
-**Motivation**
+* **Motivation**
 Motivation varies among participants, with many driven by career prospects, the desire to achieve good academic outcomes, and the opportunity to apply their knowledge in real-world projects. The use of structured tools like digital calendars and goal-setting plays a critical role in keeping students on track, but external pressures, such as overlapping deadlines, part-time work, and social commitments, often create challenges for maintaining focus and managing time effectively.
 
-**Study Approaches**
+* **Study Approaches**
 Study approaches differ widely, with some students benefiting from collaborative learning environments (team discussions, peer reviews) while others prefer self-directed study, utilizing schedules and goal-setting to organize their workload. The key success strategies identified include the use of past exam papers, hands-on learning, and breaking tasks into manageable chunks. Despite these strategies, participants face challenges like procrastination, time management issues, and the lack of hardware resources (e.g., VR headsets) for certain courses.
 
-**Digital Platforms**
+* **Digital Platforms**
 Participants also expressed the need for better alignment of academic platforms (such as a consistent Blackboard structure across courses), more coding workshops, interactive learning tools, and increased access to hardware and lab time for practical projects. Moreover, students are seeking improvements in how courses manage deadlines, with some advocating for better coordination across courses to reduce the stress caused by overlapping assignments.
 
-**Other Observations**
+* **Other Observations**
 Advice for new students largely centred on the importance of time management, starting projects early, and taking advantage of collaborative opportunities to enhance learning. Many emphasized the value of real-world projects to apply knowledge practically and to better prepare for future career opportunities.
 
-**Conclusion**
+* **Conclusion**
 In summary, the interviews underscore the need for improved academic support systems, enhanced mobile technologies, and structured guidance to address the common challenges faced by students. At the same time, they highlight the critical role of self-discipline, goal-setting, and collaboration in navigating the demands of IT and Computer Science studies. As students look forward to applying their learning in professional settings, universities can foster their success by continuing to refine educational tools and offering more practical, real-world learning experiences.
 
 ### Key Findings
@@ -126,48 +126,47 @@ My vision is to create an interactive whiteboard that displays course content, w
 ### Future Plan
 **Week 8: Initial Setup and Core Functionality**
 Goals:
-- Develop the core functionality to display PDF files in the middle of the screen.
-- Implement the hotbar for essential tools, including the ability to add post-it notes.
-- Basic post-it note functionality: allowing users to create, move, and resize them on the PDF.
+* Develop the core functionality to display PDF files in the middle of the screen.
+* Implement the hotbar for essential tools, including the ability to add post-it notes.
+* Basic post-it note functionality: allowing users to create, move, and resize them on the PDF.
  
 Tasks:
-- Create UI layout with PDF as the centerpiece.
-- Design and implement the tool hotbar (initially focusing on adding post-its).
-- Start building the logic for placing and saving post-it notes on specific sections of the PDF.
+* Create UI layout with PDF as the centerpiece.
+* Design and implement the tool hotbar (initially focusing on adding post-its).
+* Start building the logic for placing and saving post-it notes on specific sections of the PDF.
  
 **Week 9: Marking and Discussion Feature**
 Goals:
-- Enable students to mark specific text or areas on the PDF.
-- Allow students and TAs to raise questions or highlight issues directly on the document.
-- Build the basic discussion thread underneath each post-it for peer/TA responses.
- 
-Tasks:
-- Add functionality to highlight specific text/areas on the PDF where post-it notes are attached.
-- Implement post-it note interactions such as adding questions or discussion threads.
-- Allow other users (peers/TAs) to reply to questions directly under each post-it.
-- Build a basic notification system to inform users when someone replies.
+* Enable students to mark specific text or areas on the PDF.
+* Allow students and TAs to raise questions or highlight issues directly on the document.
+* Build the basic discussion thread underneath each post-it for peer/TA responses.
 
+Tasks:
+* Add functionality to highlight specific text/areas on the PDF where post-it notes are attached.
+* Implement post-it note interactions such as adding questions or discussion threads.
+* Allow other users (peers/TAs) to reply to questions directly under each post-it.
+* Build a basic notification system to inform users when someone replies.
 
 **Week 10: Enhancing Features and Collaboration**
 Goals:
-- Enable collaboration by allowing multiple users to view and edit the document simultaneously.
-- Improve the user interface for easier navigation and organization of questions/answers.
+* Enable collaboration by allowing multiple users to view and edit the document simultaneously.
+* Improve the user interface for easier navigation and organization of questions/answers.
  
 Tasks:
-- Implement real-time collaboration for multiple users viewing the same document.
-- Add functionality to organize questions based on priority, recency, or upvotes (if applicable).
-- Enhance the post-it functionality by adding different colors or categories (e.g., question, note, clarification).
+* Implement real-time collaboration for multiple users viewing the same document.
+* Add functionality to organize questions based on priority, recency, or upvotes (if applicable).
+* Enhance the post-it functionality by adding different colors or categories (e.g., question, note, clarification).
  
 **Week 11: Final Refinements, Testing, and Documentation**
 Goals:
-- Conduct final refinements to ensure a smooth user experience.
-- Test the system thoroughly, focusing on usability, integration, and collaboration features.
-- Write documentation and user guides for both students and teaching assistants.
+* Conduct final refinements to ensure a smooth user experience.
+* Test the system thoroughly, focusing on usability, integration, and collaboration features.
+* Write documentation and user guides for both students and teaching assistants.
  
 Tasks:
-- Perform user testing and gather feedback for improvements.
-- Refine the UI and interaction features based on feedback.
-- Add error handling and address potential issues (e.g., unanswered questions or cluttered notes).
-- Write clear documentation for end-users, including how to use features like post-it notes, discussions, and collaboration tools.
+* Perform user testing and gather feedback for improvements.
+* Refine the UI and interaction features based on feedback.
+* Add error handling and address potential issues (e.g., unanswered questions or cluttered notes).
+* Write clear documentation for end-users, including how to use features like post-it notes, discussions, and collaboration tools.
 
 By the end of the four weeks, the core functionality of the interactive whiteboard should be in place, allowing users to annotate course content, ask questions, and collaborate effectively.
