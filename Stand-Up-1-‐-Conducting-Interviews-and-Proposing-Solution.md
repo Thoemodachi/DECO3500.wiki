@@ -120,10 +120,10 @@ My vision is to create an interactive whiteboard that displays course content, w
 ![image](https://github.com/user-attachments/assets/fc9f6924-cdb0-4897-be4f-f6990db4c06a)
 ![image](https://github.com/user-attachments/assets/d8cbaf17-4bd4-4463-a08f-c3f7a31ecbb7)
 
-**Task Plan**
+### Future Plan
+* **Task Plan**
 ![image](https://github.com/user-attachments/assets/660af875-22a8-4316-beef-148d94a6cb40)
 
-### Future Plan
 **Week 8: Initial Setup and Core Functionality**
 Goals:
 * Develop the core functionality to display PDF files in the middle of the screen.
