@@ -23,39 +23,39 @@ Explanations of what is Social and Mobile Computing?
 Consider the context of which coders will be studying (who, what, when, where, why)
 Needs to be collaborative (person to person can interact)
  
-A.     Study Environment:
-1.     Can you tell me about the places where you typically study?
-2.     How does your study environment affect your focus or productivity?
-3.     What resources (like blackboard, YouTube, Google, online textbooks, etc) do you use to support your study?”
-3.1.   From the resources you identified, what do you like about it? If you had the power to make any changes to how you use the resource, what would it be?
-4.     Do you study with friends?
-         - If “Yes” --> Please tell me what studying with friends is like. (Where do you study, are your friends studying the same thing, when do you study together, why do you study together?)
- 
-         - If “No” --> Please tell me what studying without friends is like. (Why do you study by yourself, what are the benefits of self-study, is your reason for not studying with people because of physical restrictions (too far away?)
+* A.     Study Environment:
+* 1.     Can you tell me about the places where you typically study?
+* 2.     How does your study environment affect your focus or productivity?
+* 3.     What resources (like blackboard, YouTube, Google, online textbooks, etc) do you use to support your study?”
+* 3.1.   From the resources you identified, what do you like about it? If you had the power to make any changes to how you use the resource, what would it be?
+* 4.     Do you study with friends?
+*          - If “Yes” --> Please tell me what studying with friends is like. (Where do you study, are your friends studying the same thing, when do you study together, why do you study together?)
+*  
+*          - If “No” --> Please tell me what studying without friends is like. (Why do you study by yourself, what are the benefits of self-study, is your reason for not studying with people because of physical restrictions (too far away?)
 
-B.     Subjects and Content:
-1.     What subjects are you currently taking? Could you tell me a bit about what you're learning in those subjects?
-2.     Which topics or areas do you find most interesting or engaging?
- 
-C.     Study Habits and Routines:
-1.     How often do you study, and what does a typical study week look like for you?
-2.    Do you have any routines or habits that help you stay on top of your studies?
- 
-D.    Motivation:
-1.     Are you motivated to learn? What helps you push on with your studies?
-2.    What do you do when you procrastinate? How do you get back on track?
-3.    Can you talk about how you approach studying and how you stay motivated?
- 
-E.     Challenges and Successes:
-1.     What do you find works really well for you in your studies? Are there any particular methods or resources that help you?
-2.     What aspects of your studies do you find challenging or frustrating? Are there any areas where you feel more support or resources would be helpful?
+* * B.     Subjects and Content:
+* 1.     What subjects are you currently taking? Could you tell me a bit about what you're learning in those subjects?
+* 2.     Which topics or areas do you find most interesting or engaging?
+*  
+* C.     Study Habits and Routines:
+* 1.     How often do you study, and what does a typical study week look like for you?
+* 2.    Do you have any routines or habits that help you stay on top of your studies?
+*  
+* D.    Motivation:
+* 1.     Are you motivated to learn? What helps you push on with your studies?
+* 2.    What do you do when you procrastinate? How do you get back on track?
+* 3.    Can you talk about how you approach studying and how you stay motivated?
+*  
+* E.     Challenges and Successes:
+* 1.     What do you find works really well for you in your studies? Are there any particular methods or resources that help you?
+* 2.     What aspects of your studies do you find challenging or frustrating? Are there any areas where you feel more support or resources would be helpful?
 
-F.     Social and Mobile Computing Context:
-1.     How do you use your phone or other mobile technologies in your studies? Are there any apps or tools you rely on?
-2.     In what ways do you think mobile technology could improve your study experience?
-3.     Are there any external factors that affect how you study? (e.g. working part-time alongside study, bad time management, what issues are you facing, stress etc.)
-4.     Is there anything else you'd like to share about your study experience or any suggestions you have for improving it?
-5.     What advice would you give to someone who is just starting in IT/Computer Science?
+* F.     Social and Mobile Computing Context:
+* 1.     How do you use your phone or other mobile technologies in your studies? Are there any apps or tools you rely on?
+* 2.     In what ways do you think mobile technology could improve your study experience?
+* 3.     Are there any external factors that affect how you study? (e.g. working part-time alongside study, bad time management, what issues are you facing, stress etc.)
+* 4.     Is there anything else you'd like to share about your study experience or any suggestions you have for improving it?
+* 5.     What advice would you give to someone who is just starting in IT/Computer Science?
 
 
 **Data from 9 interviewees**
