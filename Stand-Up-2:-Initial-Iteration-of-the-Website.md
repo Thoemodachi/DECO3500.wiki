@@ -1,18 +1,33 @@
-# Account System
+# Planning Stage
+The group decided to create a visual representation of what the prototype could look like after our implementation. The following diagrams were made with figma.
+[Figma Collaboration Link](https://www.figma.com/design/wgGW7hjU20siga0qH9Qmi5/DECO3500?node-id=0-1&node-type=canvas&t=sDhotjZMC54So58a-0)
+
+Left to Right: Traversing the library of files to access
+![image](https://github.com/user-attachments/assets/7f8c45c0-109b-4c7d-ba9a-417ae3abe093)
+
+Concept of Adding Comments
+![image](https://github.com/user-attachments/assets/5cceb21c-28a8-4d90-9234-c6abef2e2d6e)
+
+
+Concept of Filtering through Comments
+![image](https://github.com/user-attachments/assets/28c01399-5296-484b-a978-73e9ae394cc7)
+
+# Implementation
+## Account System
 Accounting system was added to the collaborative website because students, staff & tutors should be distinguished and staff should have more permissions to do some actions, i.e. upvoting comments (once implemented in the final draft of project).
 
 ![image](https://github.com/user-attachments/assets/7b8c9705-d0df-43e6-a1db-8ac3acb56ccb)
 ![image](https://github.com/user-attachments/assets/4c51a311-bba5-4f2d-9f95-4210ffdd861c)
 Users can sign up and can also login into the system. For the future implementation, each account will be assigned permissions, with default permissions given to anyone who signs up through the website, and staff accounts being made manually to monitor staff account creation.
 
-# Directory System
+## Directory System
 Similarly to Blackboard, all the collaborative content is sorted into different folders, i.e. Assignments and Course Work. Users should be able to traverse the large variety of courses, and within each course will be able to select the file they wish to look at and add their comments to. 
 ![image](https://github.com/user-attachments/assets/7fdb4e61-d04d-482e-86f9-83f1f087d824)
 
 Once the user tracks down the file they wish to test, they can click on the file and will redirect to the collaborative page.
 ![image](https://github.com/user-attachments/assets/225761b3-a974-4d46-b1cf-822d97ba1638)
 
-# Collaboration & Commenting System
+## Collaboration & Commenting System
 Once a file is selected, users will be directed to a page that has the file ready to be drawn on and commented on. Users can traverse files with the arrow keys to move forward and back between pages, and the file can be drawn on directly. 
 ![image](https://github.com/user-attachments/assets/eda4582c-4818-4ae9-8c43-fbaaf78d4551)
 
