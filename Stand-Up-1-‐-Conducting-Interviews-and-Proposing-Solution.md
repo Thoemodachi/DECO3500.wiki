@@ -12,9 +12,9 @@ Where do students study
 
 
 **Question Set:**
-Full Name:
-Area of Study:
-Current Year of Study:
+* Full Name:
+* Area of Study:
+* Current Year of Study:
 
 
 **Introduction and Purpose:**
