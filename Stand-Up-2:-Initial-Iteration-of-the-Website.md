@@ -2,8 +2,8 @@
 The group decided to create a visual representation of what the prototype could look like after our implementation. The following diagrams were made with figma.
 [Figma Collaboration Link](https://www.figma.com/design/wgGW7hjU20siga0qH9Qmi5/DECO3500?node-id=0-1&node-type=canvas&t=sDhotjZMC54So58a-0)
 
-Left to Right: Traversing the library of files to access
-![image](https://github.com/user-attachments/assets/7f8c45c0-109b-4c7d-ba9a-417ae3abe093)
+Users can select the course they want to access, and then traverse the various directories to reach the file they desire
+![image](https://github.com/user-attachments/assets/35a5d286-4436-42a1-8048-d57ce9cd833f)
 
 Concept of Adding Comments
 ![image](https://github.com/user-attachments/assets/5cceb21c-28a8-4d90-9234-c6abef2e2d6e)
