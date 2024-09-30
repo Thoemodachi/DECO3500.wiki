@@ -121,7 +121,6 @@ My vision is to create an interactive whiteboard that displays course content, w
 ![image](https://github.com/user-attachments/assets/d8cbaf17-4bd4-4463-a08f-c3f7a31ecbb7)
 
 ### Future Plan
-* **Task Plan**
 ![image](https://github.com/user-attachments/assets/660af875-22a8-4316-beef-148d94a6cb40)
 
 **Week 8: Initial Setup and Core Functionality**
