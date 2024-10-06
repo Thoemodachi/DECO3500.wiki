@@ -1,0 +1,3 @@
+UQ EAIT Faculty students often encounter difficulties when reviewing learning resources, assessment guidelines, or technical documents, as they struggle to pinpoint the specific areas of concern within the materials. They are required to use screenshots accompanied by text explanations to highlight their issues, which slows down their learning progress. Even though online discussion boards and email communication are available, the response time is often too long and lacks immediacy, making these options less ideal for students who need timely assistance.
+
+Therefore, the core issue lies in how to quickly and effectively address the problems students encounter during their learning process, particularly when interacting with course documents.
