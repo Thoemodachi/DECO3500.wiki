@@ -34,11 +34,9 @@ My vision is to create an interactive whiteboard that displays course content, w
 
 ***
 
-# **Final ideation**:
-Tsung-Yao Chang’s idea:
-
-Based on my interview results, respondents often feel confused when reading learning materials or assignment guidelines. They hope to have a more direct and immediate way to discuss with peers or teaching assistants, not limited to discussion forums (e.g., ED).
-My vision is to create an interactive whiteboard that displays course content, where users can mark specific areas of confusion, such as sentences, and raise questions. Other students or teaching assistants in the class can intuitively locate these marked issues and engage in discussions with each other.
+# **Concept**:
+According to Tsung-Yao Chang’s idea:
+Create an interactive whiteboard that displays course content, where users can mark specific areas of confusion, such as sentences, and raise questions. Other students or teaching assistants in the class can intuitively locate these marked issues and engage in discussions with each other.
 
 * **Features**:
 1. PDF file is in the middle of screen, should be the PDF with task sheet, tutorial sheet, etc
