@@ -53,3 +53,39 @@ Developing an interactive, real-time collaborative tool that displays course con
 > 3. **Limitations**: 
 > Accuracy of responses will vary depending on who is actually answering the questions on shared documents
 > There is a big assumption that many users will ask AND answer questions, if there are too many questions and noone answers, the system is flawed.
+
+
+***
+
+# **User Feedback of the Concept**: 
+1. **Question Management and Prioritization**
+> * Question Prioritization: Implement a ranking system for important or common questions to help users navigate.
+> * Upvoting and Prioritization: Allow users to upvote common or urgent questions to prioritize responses.
+> * Check for Duplicate Questions: Before adding new questions, check for similar ones to avoid redundancy.
+2. **Quality Control and Responses**
+> * Quality Control of Answers: Introduce an endorsement or rating system (like Stack Overflow) to upvote or validate high-quality answers.
+> * Differentiating Staff and Peer Responses: Clearly show staff endorsements of peer answers to validate contributions.
+> * Scheduled Sessions with Staff: Schedule Q&A sessions where staff or TAs review and answer questions within a set timeframe.
+3. **Notification System**
+> * Response Notifications: Add notifications for when questions are answered or updated.
+> * Topic Update Alerts: Inform users of updates related to the topics they’ve marked.
+4. **Question Categorization and Tagging**
+> * Categories and Tags: Let users categorize or tag questions to improve searchability and usability.
+> * Search and Tagging Functionality: Implement a search bar and tag system to help users find relevant questions quickly.
+5. **Collaboration Features**
+> * Collaboration Mode: Enable real-time document editing and annotation for group projects or study sessions.
+> * Real-time Collaboration on Post-its: Ensure live updates on post-its and responses, with version control for tracking changes.
+6. **Visual and Organizational Enhancements**
+> * Post-it Customization: Allow users to change the color, size, and placement of post-its for better visual organization.
+> * Visual Media Support: Enable users to upload images or diagrams, useful for subjects needing visual explanations.
+7. **User Experience Enhancements**
+> * Anonymity Option: Provide anonymous posting options to encourage more participation.
+> * Dark Mode and Accessibility: Add features like dark mode and adjustable font sizes for better user experience and accessibility.
+> * Gamification: Introduce badges or rewards to incentivize active participation in asking and answering questions.
+8. **Integration with University Resources**
+> * Integration with UQ Resources: Embed links to lecture slides, readings, or assignments directly in post-its for quick reference.
+> * Integration with LMS: Connect with UQ’s Learning Management System (e.g., Blackboard) for seamless access to course materials.
+9. **Additional Features**
+> * Community Guidelines: Encourage respectful and thoughtful collaboration by establishing clear community guidelines.
+> * Progress Tracking: Track which questions students have asked or answered to provide a sense of accomplishment.
+
