@@ -22,4 +22,4 @@ Stand Up 2 contains a guide on how the initial prototype works.
 
 * Interaction Storyboards
 
-* UX goals
+* [UX Goals](https://github.com/Thoemodachi/DECO3500/wiki/UX-Goals)
