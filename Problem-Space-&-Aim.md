@@ -1,9 +1,5 @@
 # **Problem Space**
 University students often encounter difficulties when reviewing learning resources, assessment guidelines, or technical documents, as they struggle to pinpoint the specific areas of concern within the materials. They are required to use screenshots accompanied by text explanations to highlight their issues, which slows down their learning progress. Even though online discussion boards and email communication are available, the response time is often too long and lacks immediacy, making these options less ideal for students who need timely assistance.
 
-Therefore, the core issue lies in how to quickly and effectively address the problems students encounter during their learning process, particularly when interacting with course documents.
-
-
-
 # **Aim**
 To address the challenges university students face during their learning process, especially when they are reading learning resources, assessment guidelines, or technical documents, and often find it difficult to pinpoint specific areas of concern. They usually need to use screenshots along with text explanations to highlight their doubts, which is not only time-consuming but also affects their learning progress. Although online discussion boards and email communication are available, response times are typically too slow and do not provide immediate assistance, which is less than ideal for students who need timely support. Therefore, the core issue of this project is how to quickly and effectively resolve the difficulties students encounter when interacting with course documents during their learning process.
