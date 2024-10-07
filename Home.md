@@ -20,6 +20,6 @@ Stand Up 2 contains a guide on how the initial prototype works.
 
 * [Mood Board](https://github.com/Thoemodachi/DECO3500/wiki/Mood-Board)
 
-* Interaction Storyboards
+* [Interaction Storyboard](https://github.com/Thoemodachi/DECO3500/wiki/Interaction-Storyboard)
 
 * [UX Goals](https://github.com/Thoemodachi/DECO3500/wiki/UX-Goals)
