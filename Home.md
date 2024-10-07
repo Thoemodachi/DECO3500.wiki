@@ -12,9 +12,11 @@ Stand Up 2 contains a guide on how the initial prototype works.
 
 * [Week10 Stand Up 2 - Initial Prototype](https://github.com/Thoemodachi/DECO3500/wiki/Stand-Up-2:-Initial-Iteration-of-the-Website)
 
-* [Week11 Evaluaton of MVP - Pluralistic walkthrough]()
+* [On going... Week11 Evaluaton of MVP - Pluralistic walkthrough]()
 
 ***
+
+* [On going... Design Process Overview]()
 
 * [Problem Space & Aim](https://github.com/Thoemodachi/DECO3500/wiki/Problem-Space-&-Aim)
 
@@ -30,4 +32,4 @@ Stand Up 2 contains a guide on how the initial prototype works.
 
 * [UX Goals](https://github.com/Thoemodachi/DECO3500/wiki/UX-Goals)
 
-* [Ethical Considerations]()
+* [On going... Ethical Considerations]()
