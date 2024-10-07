@@ -54,6 +54,10 @@ Developing an interactive, real-time collaborative tool that displays course con
 > Accuracy of responses will vary depending on who is actually answering the questions on shared documents
 > There is a big assumption that many users will ask AND answer questions, if there are too many questions and noone answers, the system is flawed.
 
+***
+
+# **Target Audience**:
+Students in the UQ EAIT Faculty primarily use the Blackboard platform to access course materials and have concerns about the content of the documents.
 
 ***
 
