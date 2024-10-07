@@ -4,17 +4,21 @@ Stand Up 2 contains a guide on how the initial prototype works.
 
 ### **Contents:**
 
-* Problem Domain Research
+* [Week04 Problem Domain Articles Research](https://github.com/Thoemodachi/DECO3500/wiki/Problem-Domain-Articles-Research)
 
-* [Stand Up 1 - Interviews and Proposed Solution](https://github.com/Thoemodachi/DECO3500/wiki/Stand-Up-1-%E2%80%90-Conducting-Interviews-and-Proposing-Solution)
+* [Week08 Stand Up 1 - Interviews and Proposed Solution](https://github.com/Thoemodachi/DECO3500/wiki/Stand-Up-1-%E2%80%90-Conducting-Interviews-and-Proposing-Solution)
 
-* [Stand Up 2 - Initial Prototype](https://github.com/Thoemodachi/DECO3500/wiki/Stand-Up-2:-Initial-Iteration-of-the-Website)
+* [Week09 Observation of website prototype testing](https://github.com/Thoemodachi/DECO3500/wiki/Observation-of-website-prototype-testing)
 
-* [Observation of website prototype testing](https://github.com/Thoemodachi/DECO3500/wiki/Observation-of-website-prototype-testing)
+* [Week10 Stand Up 2 - Initial Prototype](https://github.com/Thoemodachi/DECO3500/wiki/Stand-Up-2:-Initial-Iteration-of-the-Website)
+
+* [Week11 Evaluaton of MVP - Pluralistic walkthrough]()
+
+***
 
 * [Problem Space & Aim](https://github.com/Thoemodachi/DECO3500/wiki/Problem-Space-&-Aim)
 
-* [Ideation](https://github.com/Thoemodachi/DECO3500/wiki/Ideation)
+* [Ideations and Concept](https://github.com/Thoemodachi/DECO3500/wiki/Ideations-and-Concept)
 
 * [User scenarios](https://github.com/Thoemodachi/DECO3500/wiki/User-scenarios)
 
@@ -25,5 +29,3 @@ Stand Up 2 contains a guide on how the initial prototype works.
 * [Interaction Storyboard](https://github.com/Thoemodachi/DECO3500/wiki/Interaction-Storyboard)
 
 * [UX Goals](https://github.com/Thoemodachi/DECO3500/wiki/UX-Goals)
-
-* [Evaluaton of MVP - Pluralistic walkthrough]()
