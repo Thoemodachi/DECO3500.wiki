@@ -10,7 +10,7 @@ Stand Up 2 contains a guide on how the initial prototype works.
 
 * [Stand Up 2 - Initial Prototype](https://github.com/Thoemodachi/DECO3500/wiki/Stand-Up-2:-Initial-Iteration-of-the-Website)
 
-* [Problem Space](https://github.com/Thoemodachi/DECO3500/wiki/Problem-Space)
+* [Problem Space & Aim](https://github.com/Thoemodachi/DECO3500/wiki/Problem-Space-&-Aim)
 
 * [Ideation](https://github.com/Thoemodachi/DECO3500/wiki/Ideation)
 
