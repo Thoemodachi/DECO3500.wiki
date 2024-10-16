@@ -34,4 +34,4 @@ Stand Up 2 contains a guide on how the initial prototype works.
 
 * [On going... Ethical Considerations]()
 
-[Poster](https://github.com/Thoemodachi/DECO3500/wiki/Poster)
+* [Poster](https://github.com/Thoemodachi/DECO3500/wiki/Poster)
