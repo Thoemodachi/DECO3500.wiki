@@ -33,3 +33,5 @@ Stand Up 2 contains a guide on how the initial prototype works.
 * [UX Goals](https://github.com/Thoemodachi/DECO3500/wiki/UX-Goals)
 
 * [On going... Ethical Considerations]()
+
+[Poster](https://github.com/Thoemodachi/DECO3500/wiki/Poster)
