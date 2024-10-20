@@ -6,6 +6,7 @@ For the COED3500 Website, the main features includes the following:
 
 ## Login & Multi-User Support
 The login page follows a general username password system and requires new users to create their accounts. Staff accounts are to be manually inserted into the system. Here is a preview of the finalised login and signup pages:
+
 **Login**
 ![image](https://github.com/user-attachments/assets/4ccea75a-2e57-4fbf-9fbd-ae2da71b0218)
 **Sign Up**
