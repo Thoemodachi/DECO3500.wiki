@@ -4,19 +4,9 @@ Stand Up 2 contains a guide on how the initial prototype works.
 
 ### **Contents:**
 
-* [Week04 Problem Domain Articles Research](https://github.com/Thoemodachi/DECO3500/wiki/Problem-Domain-Articles-Research)
-
-* [Week08 Stand Up 1 - Interviews and Proposed Solution](https://github.com/Thoemodachi/DECO3500/wiki/Stand-Up-1-%E2%80%90-Conducting-Interviews-and-Proposing-Solution)
-
-* [Week09 Observation of website prototype testing](https://github.com/Thoemodachi/DECO3500/wiki/Observation-of-website-prototype-testing)
-
-* [Week10 Stand Up 2 - Initial Prototype](https://github.com/Thoemodachi/DECO3500/wiki/Stand-Up-2:-Initial-Iteration-of-the-Website)
-
-* [On going... Week11 Evaluaton of MVP - Pluralistic walkthrough]()
-
-***
-
 * [On going... Design Process Overview]()
+
+* [Problem Domain Articles Research](https://github.com/Thoemodachi/DECO3500/wiki/Problem-Domain-Articles-Research)
 
 * [Problem Space & Aim](https://github.com/Thoemodachi/DECO3500/wiki/Problem-Space-&-Aim)
 
@@ -32,6 +22,19 @@ Stand Up 2 contains a guide on how the initial prototype works.
 
 * [UX Goals](https://github.com/Thoemodachi/DECO3500/wiki/UX-Goals)
 
-* [On going... Ethical Considerations]()
+* [Ethical Considerations](https://github.com/Thoemodachi/DECO3500/wiki/Ethical-Considerations)
 
 * [Poster](https://github.com/Thoemodachi/DECO3500/wiki/Poster)
+
+***
+
+* [Week08 Stand Up 1 - Interviews and Proposed Solution](https://github.com/Thoemodachi/DECO3500/wiki/Stand-Up-1-%E2%80%90-Conducting-Interviews-and-Proposing-Solution)
+
+* [Week09 Observation of website prototype testing](https://github.com/Thoemodachi/DECO3500/wiki/Observation-of-website-prototype-testing)
+
+* [Week10 Stand Up 2 - Initial Prototype](https://github.com/Thoemodachi/DECO3500/wiki/Stand-Up-2:-Initial-Iteration-of-the-Website)
+
+* [Week11 Evaluaton of MVP - Pluralistic walkthrough](https://github.com/Thoemodachi/DECO3500/wiki/Evaluaton-of-MVP-%E2%80%90-Pluralistic-walkthrough)
+
+***
+* [Tasks Assignment List](https://github.com/Thoemodachi/DECO3500/wiki/Tasks-Assignment-List)
