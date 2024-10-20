@@ -18,7 +18,7 @@ After the pluralistic walkthrough, some users were not comfortable with the logi
 ![image](https://github.com/user-attachments/assets/e70e1b47-b15d-4883-8bf1-83df6d01e3fa)
 
 In response, the team decided to give visual priority to the login button and significantly change the signup button so users no longer will accidently click signup instead of login.
-Commit: [Changes to Login UI](https://github.com/Thoemodachi/DECO3500/commit/06be5efbdc8f20de7b64f38b09594043e0566fd6)
+**Commit:** [Changes to Login UI](https://github.com/Thoemodachi/DECO3500/commit/06be5efbdc8f20de7b64f38b09594043e0566fd6)
 
 ## Location-Based Course Sorting & Home Directory
 
