@@ -41,6 +41,3 @@ Once the question/comment is placed, users can hide/display the comments by clic
 Given there is a large number of comments, users can also sort through the comments based on their categories, Urgent, Regular and Follow Up. For example, here is a comparison between having no filter (top), and with filter selecting all Regular comments:
 ![image](https://github.com/user-attachments/assets/51104a01-926a-4f13-b020-8998cfe7d3f6)
 ![image](https://github.com/user-attachments/assets/31789723-60b4-4e35-baac-1998a2a8f411)
-
-# Peer Evaluation
-TBA
