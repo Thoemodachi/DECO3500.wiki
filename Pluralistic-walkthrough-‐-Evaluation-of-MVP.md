@@ -59,3 +59,7 @@ Users want to differentiate the replies to certain questions, where if students 
 
 ## Summary:
 This Pluralistic Walkthrough reveals specific user experience and functionality improvement needs, including more intuitive navigation design, search functionality, clearer feedback mechanisms, and better file management. Most of these suggestions focus on enhancing the smoothness of user interactions and the readability of content presentation. Future development should consider improving the UI’s ease of use and integrating more functions.
+
+## Evidence of Genuine user involvement:
+* [Recording 1](https://drive.google.com/file/d/14tzHD2vcT1-WOGf5rmgmDFL4_WAnspHH/view?usp=drive_link) 
+* [Recording 2](https://drive.google.com/file/d/1Fhn2Wsp4wplb10RUinR_H0tTCC-rAogp/view?usp=drive_link)
