@@ -1,3 +1,6 @@
+### Notice
+The following research was conducted under the Education and Learning domain, however it was completed under the focus of gamification of university content. The project's main focus is still Education and Learning and focused on enhancing ease of access to answers for online course content, and the previous research is mainly outlining how Education and Learning domain is being studied and technology's significance in impacting effective education.
+
 ### **Articles**:
 
 **Article 1.**
