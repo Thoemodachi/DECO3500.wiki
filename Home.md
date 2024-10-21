@@ -1,4 +1,4 @@
-### **Contents:**
+# **Design Process:**
 
 * [Design Process Overview](https://github.com/Thoemodachi/DECO3500/wiki/Design-Process-Overview)
 
@@ -28,7 +28,7 @@
 
 
 ***
-Stand ups and Evaluations
+# **Stand ups and Evaluations:**
 
 * [Week08 Stand Up 1 - Interviews and Proposed Solution](https://github.com/Thoemodachi/DECO3500/wiki/Stand-Up-1-%E2%80%90-Conducting-Interviews-and-Proposing-Solution)
 
