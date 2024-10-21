@@ -29,23 +29,6 @@
 > * I want to go back to the previous page, such as "DECO3500/week 1."
 > * The text on the document is a bit small, and I hope it can be enlarged.
 
-## Analysis:
-**1. Registration and Login:**
-
-Users want to clearly distinguish between the functions of registration and login to avoid confusion. Simplifying the login process is critical, especially as most users already have accounts. Making the registration button less visually prominent could help reduce confusion.
-
-**2. Location Authorization and Viewing Location Results:**
-
-Users are unclear about the context of the location data, indicating the system needs to provide better explanations. Improving descriptions and prompts will help users understand the displayed data. Furthermore, calendar integration and course time sorting would enhance users' learning schedule planning, providing added value for time management.
-
-**3. Browsing Courses, Folders, and Files:**
-
-Users want improved navigation and clearer page feedback. For example, buttons spaced too far apart could cause inconvenience, especially when multitasking. Using color changes to indicate the current location would enhance users' spatial awareness. Breadcrumb navigation would add flexibility and intuitive control over page operations. Adding search features would improve usability in systems with large content volumes, especially when there are multiple folder structures.
-
-**4. Marking Problems, Asking Questions, and Commenting:**
-
-Users want to differentiate problem categories using color, which would speed up problem identification. The file-opening issue, caused by missing database support, needs a technical solution. The request to adjust text size reflects a readability issue, and adding a font size adjustment feature would cater to diverse user needs, especially when reading large amounts of text.
-
 # Results
 
 ## Task 1: Registration and Login Process Issues
@@ -112,3 +95,20 @@ Users want to differentiate problem categories using color, which would speed up
 3. **Gavin**: No specific comment provided.
 4. **Sherry**: The section displaying the question and the response text is a bit too small, making it inconvenient to read. If it could be enlarged, it would make this feature easier to use.
 
+
+## Analysis:
+**1. Registration and Login:**
+
+Users want to clearly distinguish between the functions of registration and login to avoid confusion. Simplifying the login process is critical, especially as most users already have accounts. Making the registration button less visually prominent could help reduce confusion.
+
+**2. Location Authorization and Viewing Location Results:**
+
+Users are unclear about the context of the location data, indicating the system needs to provide better explanations. Improving descriptions and prompts will help users understand the displayed data. Furthermore, calendar integration and course time sorting would enhance users' learning schedule planning, providing added value for time management.
+
+**3. Browsing Courses, Folders, and Files:**
+
+Users want improved navigation and clearer page feedback. For example, buttons spaced too far apart could cause inconvenience, especially when multitasking. Using color changes to indicate the current location would enhance users' spatial awareness. Breadcrumb navigation would add flexibility and intuitive control over page operations. Adding search features would improve usability in systems with large content volumes, especially when there are multiple folder structures.
+
+**4. Marking Problems, Asking Questions, and Commenting:**
+
+Users want to differentiate problem categories using color, which would speed up problem identification. The file-opening issue, caused by missing database support, needs a technical solution. The request to adjust text size reflects a readability issue, and adding a font size adjustment feature would cater to diverse user needs, especially when reading large amounts of text.
