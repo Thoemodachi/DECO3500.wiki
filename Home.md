@@ -1,4 +1,4 @@
-# **Design Process:**
+# **Design Process & Artefacts:**
 
 * [Design Process Overview](https://github.com/Thoemodachi/DECO3500/wiki/Design-Process-Overview)
 
