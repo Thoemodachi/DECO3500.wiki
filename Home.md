@@ -1,7 +1,3 @@
-### Notes:
-Stand Up 1 contains work from our research into the domain of Education and Learning, and how it formed our direction towards collaborative learning.
-Stand Up 2 contains a guide on how the initial prototype works.
-
 ### **Contents:**
 
 * [On going... Design Process Overview]()
