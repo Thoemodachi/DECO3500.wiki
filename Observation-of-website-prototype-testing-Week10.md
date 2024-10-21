@@ -1,3 +1,6 @@
+# **Setup**
+> > The following evaluation was conducted as a Simulated Evaluation, a fusion of an Observation and Cognitive Walkthrough. Observations were conducted in the participant's studying location, notably UQ Classrooms, Libraries and Bedrooms. The goal of the Simulated Evaluation was to observe the usage of our prototype in the setting the students would most likely use the product and understand what worked and needed improving.
+
 # **Outcomes**:
 ### **User Interaction Issues**:
 1. Comment Category Confusion
