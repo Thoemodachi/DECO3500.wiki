@@ -29,6 +29,13 @@
 > * I want to go back to the previous page, such as "DECO3500/week 1."
 > * The text on the document is a bit small, and I hope it can be enlarged.
 
+**5. Multi-User Interaction:
+> * The space for displaying question and reply content should be larger.
+> * Theo: I think students and staff should be able to see how many people upvote the answers they agree with to show which responses are more correct than the others
+> * Gavin: No Comment
+> * Sherry: The section displaying the question and the response text is a bit too small, making it inconvenient to read. If it could be enlarged, it would make this feature easier to use.
+
+
 ## Analysis:
 **1. Registration and Login:**
 
@@ -45,6 +52,10 @@ Users want improved navigation and clearer page feedback. For example, buttons s
 **4. Marking Problems, Asking Questions, and Commenting:**
 
 Users want to differentiate problem categories using color, which would speed up problem identification. The file-opening issue, caused by missing database support, needs a technical solution. The request to adjust text size reflects a readability issue, and adding a font size adjustment feature would cater to diverse user needs, especially when reading large amounts of text.
+
+**5. Upvoting System:**
+
+Users want to differentiate the replies to certain questions, where if students agree that one reply is better than another, they can upvote the reply and be seen as the best reply. This would mean implementing a button to keep track of how many upvotes a reply instance has.
 
 ## Summary:
 This Pluralistic Walkthrough reveals specific user experience and functionality improvement needs, including more intuitive navigation design, search functionality, clearer feedback mechanisms, and better file management. Most of these suggestions focus on enhancing the smoothness of user interactions and the readability of content presentation. Future development should consider improving the UI’s ease of use and integrating more functions.
