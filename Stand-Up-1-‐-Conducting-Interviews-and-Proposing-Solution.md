@@ -169,3 +169,20 @@ Tasks:
 * Write clear documentation for end-users, including how to use features like post-it notes, discussions, and collaboration tools.
 
 By the end of the four weeks, the core functionality of the interactive whiteboard should be in place, allowing users to annotate course content, ask questions, and collaborate effectively.
+
+
+***
+
+### Evidence of Genuine user involvement:
+* [DECO3500 - Interview - Elta .docx](https://github.com/user-attachments/files/17455087/DECO3500.-.Interview.-.Elta.docx)
+* [DECO3500 - Interview - Wen .docx](https://github.com/user-attachments/files/17455088/DECO3500.-.Interview.-.Wen.docx)
+* [DECO3500 - Interview - Zoe .docx](https://github.com/user-attachments/files/17455089/DECO3500.-.Interview.-.Zoe.docx)
+* [DECO3500 - Interview - Ant .docx](https://github.com/user-attachments/files/17455094/DECO3500.-.Interview.-.Ant.docx)
+* [interview_Henry.docx](https://github.com/user-attachments/files/17455103/interview_Henry.docx)
+* [interview_peter.docx](https://github.com/user-attachments/files/17455104/interview_peter.docx)
+* [Interview Ricardo Summary.docx](https://github.com/user-attachments/files/17455091/Interview.Ricardo.Summary.docx)
+* [Interview Ricardo.docx](https://github.com/user-attachments/files/17455092/Interview.Ricardo.docx)
+* [Aryan Summary.docx](https://github.com/user-attachments/files/17455093/Aryan.Summary.docx)
+* [Transcript-aryan.txt](https://github.com/user-attachments/files/17455106/Transcript-aryan.txt)
+* [Jordan Summary.docx](https://github.com/user-attachments/files/17455105/Jordan.Summary.docx)
+* [Transcript-jordan.txt](https://github.com/user-attachments/files/17455107/Transcript-jordan.txt)
