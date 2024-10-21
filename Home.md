@@ -1,6 +1,6 @@
 ### **Contents:**
 
-* [On going... Design Process Overview]()
+* [Design Process Overview](https://github.com/Thoemodachi/DECO3500/wiki/Design-Process-Overview)
 
 * [Problem Domain Articles Research](https://github.com/Thoemodachi/DECO3500/wiki/Problem-Domain-Articles-Research)
 
@@ -18,9 +18,14 @@
 
 * [UX Goals](https://github.com/Thoemodachi/DECO3500/wiki/UX-Goals)
 
-* [Ethical Considerations](https://github.com/Thoemodachi/DECO3500/wiki/Ethical-Considerations)
+* [Prototyping & Iterative Build](https://github.com/Thoemodachi/DECO3500/wiki/Prototyping-Process-&-Iterative-Builds)
+
+* [Full Showcase Video](https://www.youtube.com/watch?v=KJoRz-eURx8)
 
 * [Poster](https://github.com/Thoemodachi/DECO3500/wiki/Poster)
+
+* [Ethical Considerations](https://github.com/Thoemodachi/DECO3500/wiki/Ethical-Considerations)
+
 
 ***
 Stand ups and Evaluations
@@ -31,7 +36,7 @@ Stand ups and Evaluations
 
 * [Week10 Stand Up 2 - Initial Prototype](https://github.com/Thoemodachi/DECO3500/wiki/Stand-Up-2:-Initial-Iteration-of-the-Website)
 
-* [Week11 Evaluaton of MVP - Pluralistic walkthrough](https://github.com/Thoemodachi/DECO3500/wiki/Evaluaton-of-MVP-%E2%80%90-Pluralistic-walkthrough)
+* [Week11 Evaluation of MVP - Pluralistic walkthrough](https://github.com/Thoemodachi/DECO3500/wiki/Pluralistic-walkthrough-%E2%80%90-Evaluation-of-MVP-week11)
 
 ***
 * [Tasks Assignment List](https://github.com/Thoemodachi/DECO3500/wiki/Tasks-Assignment-List)
