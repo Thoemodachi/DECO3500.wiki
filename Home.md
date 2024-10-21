@@ -36,7 +36,7 @@ Stand ups and Evaluations
 
 * [Week10 Stand Up 2 - Initial Prototype](https://github.com/Thoemodachi/DECO3500/wiki/Stand-Up-2:-Initial-Iteration-of-the-Website)
 
-* [Week11 Evaluation of MVP - Pluralistic walkthrough](https://github.com/Thoemodachi/DECO3500/wiki/Pluralistic-walkthrough-%E2%80%90-Evaluation-of-MVP)
+* [Week11 Evaluation of MVP - Pluralistic Walkthrough](https://github.com/Thoemodachi/DECO3500/wiki/Evaluation-of-MVP-%E2%80%90-Pluralistic-Walkthrough)
 
 ***
 * [Tasks Assignment List](https://github.com/Thoemodachi/DECO3500/wiki/Tasks-Assignment-List)
