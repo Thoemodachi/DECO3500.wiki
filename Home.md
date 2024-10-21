@@ -32,7 +32,7 @@ Stand ups and Evaluations
 
 * [Week08 Stand Up 1 - Interviews and Proposed Solution](https://github.com/Thoemodachi/DECO3500/wiki/Stand-Up-1-%E2%80%90-Conducting-Interviews-and-Proposing-Solution)
 
-* [Week09 Observation of website prototype testing](https://github.com/Thoemodachi/DECO3500/wiki/Observation-of-website-prototype-testing)
+* [Week09 Observation of Website Prototype Testing](https://github.com/Thoemodachi/DECO3500/wiki/Observation-of-Website-Prototype-Testing)
 
 * [Week10 Stand Up 2 - Initial Prototype](https://github.com/Thoemodachi/DECO3500/wiki/Stand-Up-2:-Initial-Iteration-of-the-Website)
 
