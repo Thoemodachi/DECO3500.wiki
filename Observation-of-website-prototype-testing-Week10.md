@@ -33,7 +33,7 @@
 > > Small font sizes made reading difficult, and the lack of zoom functionality was highlighted as a limitation.
 
 2. Highlighting and Drawing Line Adjustments
-> > Users reported that highlighted lines were too thick and preferred colors similar to highlighter pens.
+> > Users reported that highlighted lines were too thick and preferred colors similar to highlighter pens. it was also noted the lacking effectiveness of the drawing system as a whole, and some users gave alternative ideas including using little markers to replace tracing around content.
 
 3. Visual and Action Feedback
 > > Users needed clearer feedback on tasks like file uploads and comment submissions.
