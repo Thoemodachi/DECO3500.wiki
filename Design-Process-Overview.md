@@ -80,4 +80,5 @@ For future iterations, we identified several areas for potential enhancement:
 
 
 **Chart of Progression**
+
 ![image](https://github.com/user-attachments/assets/5482b620-9a4c-48ea-a866-5915fa5dda18)
