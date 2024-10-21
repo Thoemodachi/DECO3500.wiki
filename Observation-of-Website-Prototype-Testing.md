@@ -80,3 +80,12 @@
 
 # **Summary**:
 The current learning platform prototype exhibits several usability issues in areas such as the commenting system, drawing tools, file search, resource integration, and action feedback. These problems have impacted user efficiency and overall experience. To enhance the platform’s overall performance, it is necessary to systematically address these issues. Specifically, the comment and filter interface should be redesigned, the drawing tool functionality should be optimized, file search and resource management efficiency should be improved, and more immediate and visible visual feedback should be provided. These improvements will contribute to a more intuitive, efficient, and user-friendly learning platform that meets user needs.
+
+***
+
+## Evidence of Genuine user involvement:
+[Gavin - User Evaluation.pdf](https://github.com/user-attachments/files/17455127/Gavin.-.User.Evaluation.pdf)
+[Neil - ObservationReport_Neil.docx](https://github.com/user-attachments/files/17455128/Neil.-.ObservationReport_Neil.docx)
+[NN - User Evaluation.docx](https://github.com/user-attachments/files/17455129/NN.-.User.Evaluation.docx)
+[Sherry - ObservationReport.docx](https://github.com/user-attachments/files/17455130/Sherry.-.ObservationReport.docx)
+[Theo - Shane Baptist.docx](https://github.com/user-attachments/files/17455131/Theo.-.Shane.Baptist.docx)
